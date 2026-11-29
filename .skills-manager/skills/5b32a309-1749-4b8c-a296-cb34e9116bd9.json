@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b32a309-1749-4b8c-a296-cb34e9116bd9",
+  "path": "codebase-design",
+  "path_key": "codebase-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0afe8d8c-ec54-4b46-8a3f-4f88c6c29261",
+  "path": "chief-of-staff",
+  "path_key": "chief-of-staff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

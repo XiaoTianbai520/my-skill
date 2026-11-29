@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "352eea59-c7dd-4972-b08e-7e1779b90d0e",
+  "path": "claude-handoff",
+  "path_key": "claude-handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

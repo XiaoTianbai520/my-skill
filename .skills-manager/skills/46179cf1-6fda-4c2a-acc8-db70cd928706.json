@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46179cf1-6fda-4c2a-acc8-db70cd928706",
+  "path": "setup-ts-deep-modules",
+  "path_key": "setup-ts-deep-modules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

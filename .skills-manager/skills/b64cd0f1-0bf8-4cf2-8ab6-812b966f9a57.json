@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b64cd0f1-0bf8-4cf2-8ab6-812b966f9a57",
+  "path": "git-guardrails-claude-code",
+  "path_key": "git-guardrails-claude-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

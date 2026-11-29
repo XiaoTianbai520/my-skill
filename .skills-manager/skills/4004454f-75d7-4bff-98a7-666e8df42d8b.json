@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4004454f-75d7-4bff-98a7-666e8df42d8b",
+  "path": "scaffold-exercises",
+  "path_key": "scaffold-exercises",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

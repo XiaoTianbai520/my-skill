@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ae8ac00-b283-4339-8022-3a8ca654690e",
+  "path": "grill-with-docs",
+  "path_key": "grill-with-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

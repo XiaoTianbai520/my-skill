@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "494a2b34-9cc6-42d4-87fc-972a2b14472b",
+  "path": "triage",
+  "path_key": "triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

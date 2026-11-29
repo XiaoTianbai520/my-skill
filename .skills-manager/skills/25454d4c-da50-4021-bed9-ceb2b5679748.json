@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25454d4c-da50-4021-bed9-ceb2b5679748",
+  "path": "writing-beats",
+  "path_key": "writing-beats",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

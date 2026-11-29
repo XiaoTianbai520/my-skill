@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eac96142-b641-41d5-8101-2c93cbda3a3e",
+  "path": "research",
+  "path_key": "research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

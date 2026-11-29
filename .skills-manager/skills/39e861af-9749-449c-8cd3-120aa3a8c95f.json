@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39e861af-9749-449c-8cd3-120aa3a8c95f",
+  "path": "loop-me",
+  "path_key": "loop-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
