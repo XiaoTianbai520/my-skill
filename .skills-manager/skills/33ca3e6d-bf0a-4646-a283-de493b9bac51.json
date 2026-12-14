@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33ca3e6d-bf0a-4646-a283-de493b9bac51",
+  "path": "page-to-design-md",
+  "path_key": "page-to-design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
