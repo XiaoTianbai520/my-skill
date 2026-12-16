@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9211fa6e-e321-43e4-85d2-16163da246ce",
+  "path": "to-questionnaire",
+  "path_key": "to-questionnaire",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
