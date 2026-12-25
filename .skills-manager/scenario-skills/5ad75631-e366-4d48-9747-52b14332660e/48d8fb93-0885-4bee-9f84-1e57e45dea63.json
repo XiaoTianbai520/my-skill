@@ -5,7 +5,7 @@
   "sort_order": 2,
   "tools": {
     "antigravity": true,
-    "claude_code": true,
+    "claude_code": false,
     "cline": true,
     "codebuddy": true,
     "codex": true,
